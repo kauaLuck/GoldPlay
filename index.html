@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>GoldPlay - Streaming de Filmes e Séries</title>
     <link rel="stylesheet" href="./src/styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,55 +21,53 @@
 
             <nav aria-label="Navegação Principal">
                 <ul class="itens-navigation">
-                    <li><a href="">Início</a></li>
-                    <li><a href="">Gêneros</a></li>
-                    <li><a href="">Planos</a></li>
-                    <li><a href="">Catálogos</a></li>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Gêneros</a></li>
+                    <li><a href="#">Planos</a></li>
+                    <li><a href="#">Catálogos</a></li>
                 </ul>
             </nav>
         </div>
 
         <div class="container-search">
-
-            <form>
-                <input type="text">
-                <button><img src="./src/assets/image/lupa-pesquisa.svg" alt="icon Lupa"></button>
+            <form role="search">
+                <input type="search" placeholder="Buscar filmes, séries..." aria-label="Buscar no catálogo">
+                <button type="submit" aria-label="Pesquisar">
+                    <img src="./src/assets/image/lupa-pesquisa.svg" alt="">
+                </button>
             </form>
 
-            <nav>
-                <a href="" class="btnHeader">Entrar</a>
-            </nav>
-
+            <div>
+                <a href="#" class="btnHeader">Entrar</a>
+            </div>
         </div>
-
     </header>
 
     <main>
-        <h1>Todo o entreterimento em um <span>único lugar</span></h1>
+        <h1>Todo o entretenimento em um <span>único lugar</span></h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
             magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-            commodo consequat. </p>
-        <nav>
-            <a href="" class="btnPrimary">Começar agora</a>
-            <a href="" class="btnOutline">Conheça a plataforma</a>
-        </nav>
+            commodo consequat.</p>
+        <div class="hero-actions">
+            <a href="#" class="btnPrimary">Começar agora</a>
+            <a href="#" class="btnOutline">Conheça a plataforma</a>
+        </div>
     </main>
 
     <section class="section-genre">
-
         <div>
             <h2>Gêneros <span>Sugeridos</span></h2>
             <div class="container-genre">
                 <div class="card-genre">
-                    <img src="./src/assets/image/terrorIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/terrorIllustration.svg" alt="Ilustração de Terror" loading="lazy">
                     <div class="details-genre">
                         <h3>Terror</h3>
-                        <p>Magia e fantasia animada</p>
+                        <p>Suspense e histórias assustadoras</p>
                     </div>
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/ScienceFictionIllustration.svg" alt="Ilustração de Gênero"
+                    <img src="./src/assets/image/ScienceFictionIllustration.svg" alt="Ilustração de Ficção Científica"
                         loading="lazy">
                     <div class="details-genre">
                         <h3>Ficção Científica</h3>
@@ -78,23 +76,23 @@
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/AdventureIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/AdventureIllustration.svg" alt="Ilustração de Aventura" loading="lazy">
                     <div class="details-genre">
                         <h3>Aventura</h3>
-                        <p>Exploração e complicações</p>
+                        <p>Exploração e desafios</p>
                     </div>
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/ActionIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/ActionIllustration.svg" alt="Ilustração de Ação" loading="lazy">
                     <div class="details-genre">
                         <h3>Ação</h3>
-                        <p>Histórias de ação</p>
+                        <p>Histórias de ação e adrenalina</p>
                     </div>
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/AnimationIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/AnimationIllustration.svg" alt="Ilustração de Animação" loading="lazy">
                     <div class="details-genre">
                         <h3>Animação</h3>
                         <p>Magia e fantasia animada</p>
@@ -102,26 +100,27 @@
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/animeIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/animeIllustration.svg" alt="Ilustração de Anime" loading="lazy">
                     <div class="details-genre">
                         <h3>Anime</h3>
-                        <p>Desenhos orientais</p>
+                        <p>Animações japonesas</p>
                     </div>
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/RomanceIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/RomanceIllustration.svg" alt="Ilustração de Romance" loading="lazy">
                     <div class="details-genre">
                         <h3>Romance</h3>
-                        <p>Histórias de amor de paixão</p>
+                        <p>Histórias de amor e paixão</p>
                     </div>
                 </div>
 
                 <div class="card-genre">
-                    <img src="./src/assets/image/documentaryIllustration.svg" alt="Ilustração de Gênero" loading="lazy">
+                    <img src="./src/assets/image/documentaryIllustration.svg" alt="Ilustração de Documentário"
+                        loading="lazy">
                     <div class="details-genre">
-                        <h3>documentário</h3>
-                        <p>Casos reais e biografias.</p>
+                        <h3>Documentário</h3>
+                        <p>Casos reais e biografias</p>
                     </div>
                 </div>
             </div>
@@ -129,21 +128,67 @@
     </section>
 
     <section class="section-movies">
-        <h2>NOSSOS <span>FILMES</span></h2>
-        <div class="container-movies">
-            <img src="./src/assets/image/filme.svg" alt="capa de filme" loading="lazy">
-            <img src="./src/assets/image/filme-1.svg" alt="capa de filme" loading="lazy">
-            <img src="./src/assets/image/filme-1.svg" alt="capa de filme" loading="lazy">
-            <1mg src="./src/assets/image/filme-2.svg" alt="capa de filme" loading="lazy">
-            <1mg src="./src/assets/image/filme-3.svg" alt="capa de filme" loading="lazy">
-    1       <2mg src="./src/assets/image/filme-4.svg" alt="capa de filme" loading="lazy">
-    2 1     <3mg src="./src/assets/image/filme-5.svg" alt="capa de filme" loading="lazy">
-    3 2     <4mg src="./src/assets/image/filme-6.svg" alt="capa de filme" loading="lazy">
-    4 3     <5mg src="./src/assets/image/filme-7.svg" alt="capa de filme" loading="lazy">
-    5 4     <6mg src="./src/assets/image/filme-8.svg" alt="capa de filme" loading="lazy">
-    6 5     <7mg src="./src/assets/image/filme-9.svg" alt="capa de filme" loading="lazy">
-    7 6     <8g src="./src/assets/image/filme-19.svg" alt="capa de filme" loading="lazy">
-    8 72div9
-    </8c3ion19
-</body9
-</html19
+        <div class="section-movies-container">
+            <h2>NOSSOS <span>FILMES</span></h2>
+
+
+            <div class="container-movies">
+                <img src="./src/assets/image/filme.svg" alt="Capa de filme 1" loading="lazy">
+                <img src="./src/assets/image/filme-1.svg" alt="Capa de filme 2" loading="lazy">
+                <img src="./src/assets/image/filme-2.svg" alt="Capa de filme 3" loading="lazy">
+                <img src="./src/assets/image/filme-3.svg" alt="Capa de filme 4" loading="lazy">
+                <img src="./src/assets/image/filme-4.svg" alt="Capa de filme 5" loading="lazy">
+                <img src="./src/assets/image/filme-5.svg" alt="Capa de filme 6" loading="lazy">
+                <img src="./src/assets/image/filme-6.svg" alt="Capa de filme 7" loading="lazy">
+                <img src="./src/assets/image/filme-7.svg" alt="Capa de filme 8" loading="lazy">
+                <img src="./src/assets/image/filme-8.svg" alt="Capa de filme 9" loading="lazy">
+                <img src="./src/assets/image/filme-9.svg" alt="Capa de filme 10" loading="lazy">
+                <img src="./src/assets/image/filme-10.svg" alt="Capa de filme 11" loading="lazy">
+                <img src="./src/assets/image/filme-11.svg" alt="Capa de filme 12" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+      <section class="section-differentiators">
+        
+        <div>
+
+
+            <div class="differentiators-content">
+                <h2>Nossos <span>Diferenciais</span></h2>
+                <p>Elevamos sua experiência cinematográfica a um novo patamar de luxo e tecnologia.</p>
+            </div>
+
+
+            <div class="differentiators-container">
+                <div class="differentiators-card">
+                    <img src="./src/assets/image/iconCatalogo.svg" alt="">
+                    <h3>Catálogo Completo</h3>
+                    <p>Milhares de filmes e séries para você escolher, com novidades chegando sempre.</p>
+                </div>
+                <div class="differentiators-card">
+                    <img src="./src/assets/image/iconLugar.svg" alt="">
+                    <h3>Assista Onde Quiser</h3>
+                    <p>Tenha seus conteúdos favoritos na palma da mão, em qualquer lugar e a qualquer hora.</p>
+                </div>
+                <div class="differentiators-card">
+                    <img src="./src/assets/image/iconPreco.svg" alt="">
+                    <h3>Preço Acessível</h3>
+                    <p>Planos que cabem no seu bolso para você aproveitar o melhor do entretenimento sem pesar no orçamento.</p>
+                </div>
+                <div class="differentiators-card">
+                    <img src="./src/assets/image/iconQualidade.svg" alt="">
+                    <h3>Qualidade de Cinema</h3>
+                    <p>Imagem de alta qualidade para transformar qualquer lugar em uma experiência cinematográfica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <footer>
+                <p>Feito por Kauã</p>
+            </footer>
+
+</body>
+
+</html>
