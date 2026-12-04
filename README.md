@@ -41,7 +41,7 @@ O GoldPlay é um projeto desenvolvido durante meus estudos em Front-end com o ob
 
 <!-- EXEMPLO DE LAYOUT: -->
 ##  Layout
-![Web1](https://github.com/kauaLuck/AgencyWeb/blob/main/Thumb-AgencyWeb.png)
+![Web1](https://raw.githubusercontent.com/kauaLuck/GoldPlay/526b444a684b5a601a9a4a54495eb6b920ab1ef2/Group%20509.svg)
 
 ---
 
